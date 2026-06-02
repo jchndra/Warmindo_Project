@@ -298,7 +298,7 @@
             <div class="category-pill" onclick="filterKategori('mie', this)">🍜 Mie</div>
             <div class="category-pill" onclick="filterKategori('nasi', this)">🍚 Nasi</div>
             <div class="category-pill" onclick="filterKategori('minuman', this)">🥤 Minuman</div>
-            <div class="category-pill" onclick="filterKategori('cemilan', this)">🍟 Cemilan</div>
+            <div class="category-pill" onclick="filterKategori('snack extra', this)">🍟 Snack Extra</div>
         </div>
 
         <h6 class="font-weight-bold mb-3 text-dark">Daftar Menu Pilihan</h6>
